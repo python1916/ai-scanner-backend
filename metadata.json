@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI System Scanner",
+  "description": "An intelligent system diagnostics tool that leverages the Gemini API to analyze device health and provide actionable recommendations.",
+  "requestFramePermissions": []
+}
